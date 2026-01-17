@@ -9,3 +9,10 @@
 
 # Don't ignore files inside the kivicare-clinic-management-system directory
 !kivicare-clinic-management-system/**
+
+
+# Don't ignore the kivicare-pro directory
+!kivicare-pro/
+
+# Don't ignore files inside the kivicare-pro directory
+!kivicare-pro/**

@@ -1,0 +1,282 @@
+# Copyright (C) 2022 iqonic
+# This file is distributed under the same license as the KiviCare - Clinic & Patient Management System Pro (EHR) plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: KiviCare - Clinic & Patient Management System Pro (EHR) 1.2.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/kivicare-pro\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2022-04-06T10:55:49+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.6.0\n"
+"X-Domain: kiviCare-clinic-&-patient-management-system-pro\n"
+
+#. Plugin Name of the plugin
+msgid "KiviCare - Clinic & Patient Management System Pro (EHR)"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://iqonic.design"
+msgstr ""
+
+#. Description of the plugin
+msgid "KiviCare - Clinic & Patient Management System Pro (EHR) is an add on with extended feature for clinic and patient management (EHR) plugin."
+msgstr ""
+
+#. Author of the plugin
+msgid "iqonic"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "http://iqonic.design/"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:86
+msgid "Warning: <b><i> KiviCare - Clinic & Patient Management System Pro </i>  </b> Requires Plugin Version :  <b> <i> KiviCare - Clinic & Patient Management System (EHR) V"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:92
+msgid "Warning: <b><i> KiviCare - Clinic & Patient Management System Pro </i>  </b> Requires <b> <i> KiviCare - Clinic & Patient Management System (EHR) </i></b>."
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:98
+msgid "Warning: <b> <i> KiviCare - Clinic & Patient Management System (EHR) </i></b> is Deactive."
+msgstr ""
+
+#: proApp/filters/KCProDashboardFilters.php:53
+msgid "doctor dashboard"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:49
+msgid "Save google setting successfully"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:55
+msgid "Google setting not saved"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:90
+msgid "Google Calendar Connected"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:113
+msgid "Google Calendar Disconnected"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:312
+msgid "Google template  saved successfully."
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:340
+msgid "Patient Calender enable"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:346
+msgid "Patient Calender disable"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:67
+msgid "Language updated successfully"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:73
+msgid "Language updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:157
+msgid "Successfully print prescription"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:163
+msgid "No Data Found"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:171
+msgid "Failed to print"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:183
+msgid "Theme Color updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:189
+msgid "Theme Color not updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:202
+msgid "Theme logo updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:208
+msgid "Failed to update theme logo"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:222
+msgid "Theme loader updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:228
+msgid "Failed to update theme loader"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:241
+#: proApp/filters/KCProLanaguageFilters.php:249
+msgid "Theme mode updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:292
+#: proApp/filters/KCProLanaguageFilters.php:309
+#: proApp/filters/KCProLanaguageFilters.php:661
+msgid "Configuration saved"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:297
+#: proApp/filters/KCProLanaguageFilters.php:314
+#: proApp/filters/KCProLanaguageFilters.php:666
+msgid "Configuration not saved"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:453
+msgid "Add Report Successfully"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:489
+msgid "Report Deleted Successfully"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:494
+msgid "Report not Deleted Successfully"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:545
+msgid "SMS template  saved successfully."
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:625
+msgid "Language File Updated successfully."
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:630
+msgid "Failed to update file"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:754
+msgid "Failed to save"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:758
+msgid "Setting Saved"
+msgstr ""
+
+#: proApp/filters/KCProMultiClinicFilters.php:58
+#: proApp/filters/KCProMultiClinicFilters.php:66
+msgid "Clinic admin email is already exist."
+msgstr ""
+
+#: proApp/filters/KCProMultiClinicFilters.php:156
+msgid "Clinic has been saved successfully"
+msgstr ""
+
+#: proApp/filters/KCProMultiClinicFilters.php:161
+msgid "Clinic has not been saved successfully"
+msgstr ""
+
+#: proApp/filters/KCProMultiClinicFilters.php:248
+#: proApp/filters/KCProMultiClinicFilters.php:585
+#: proApp/filters/KCProMultiClinicFilters.php:594
+msgid "Clinic data"
+msgstr ""
+
+#: proApp/filters/KCProSettingFilters.php:40
+#: proApp/filters/KCProSettingFilters.php:56
+msgid "Failed to update  setting"
+msgstr ""
+
+#: proApp/filters/KCProSettingFilters.php:50
+msgid "Setting update successfully"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:255
+msgid "Date:"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:268
+msgid "Dr."
+msgstr ""
+
+#: utils/kc_pro_helpers.php:269
+msgid "Qualifications:"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:272
+msgid "Address:"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:276
+#: utils/kc_pro_helpers.php:304
+msgid "Contact No:"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:277
+#: utils/kc_pro_helpers.php:300
+msgid "Email:"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:286
+msgid "Patient Name:"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:290
+msgid "Age:"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:294
+msgid "Gender:"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:312
+msgid "Prescriptions"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:316
+msgid "Name"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:318
+msgid "Instruction"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:320
+msgid "Frequency"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:322
+msgid "Duration"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:334
+msgid " day"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:345
+msgid "Clinical Detail"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:350
+msgid "Problems"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:357
+msgid "Observations"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:364
+msgid "Notes"
+msgstr ""
+
+#: utils/kc_pro_helpers.php:412
+msgid "Doctor Signature:"
+msgstr ""

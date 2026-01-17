@@ -1,0 +1,377 @@
+# Copyright (C) 2023 iqonic
+# This file is distributed under the same license as the KiviCare - Clinic & Patient Management System Pro (EHR) plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: KiviCare - Clinic & Patient Management System Pro (EHR) 2.0.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/kivicare-pro\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2023-01-09T12:02:42+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.6.0\n"
+"X-Domain: kiviCare-clinic-&-patient-management-system-pro\n"
+
+#. Plugin Name of the plugin
+msgid "KiviCare - Clinic & Patient Management System Pro (EHR)"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://iqonic.design"
+msgstr ""
+
+#. Description of the plugin
+msgid "KiviCare - Clinic & Patient Management System Pro (EHR) is an add on with extended feature for clinic and patient management (EHR) plugin."
+msgstr ""
+
+#. Author of the plugin
+msgid "iqonic"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "http://iqonic.design/"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:85
+#: proApp/baseClasses/KCProActivate.php:91
+msgid "Warning:"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:85
+#: proApp/baseClasses/KCProActivate.php:91
+msgid "KiviCare - Clinic & Patient Management System Pro"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:85
+msgid " Requires Plugin Version :  "
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:85
+msgid "KiviCare - Clinic & Patient Management System (EHR) V"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:85
+msgid "your current plugin version is"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:91
+msgid "Requires"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:91
+msgid "KiviCare - Clinic & Patient Management System (EHR)"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:97
+msgid "Warning: kiviCare-clinic-&-patient-management-system-pro"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:97
+msgid " is deactivate Because kivicare-clinic-management-system is not active"
+msgstr ""
+
+#: proApp/baseClasses/KCProActivate.php:97
+msgid "Note:kivicare-clinic-management-system plugin is active still receiving this message then Make sure that kivicare-clinic-management-system plugin folder is same as \" kivicare-clinic-management-system\" in wp-content/plugins."
+msgstr ""
+
+#: proApp/filters/KCProBillingFilters.php:177
+#: proApp/filters/KCProBillingFilters.php:268
+msgid "No encounter found"
+msgstr ""
+
+#: proApp/filters/KCProBillingFilters.php:208
+msgid "Encounter list"
+msgstr ""
+
+#: proApp/filters/KCProBillingFilters.php:276
+msgid "Encounter list without bills"
+msgstr ""
+
+#: proApp/filters/KCProCommonFilters.php:34
+msgid "failed to Checkout Clinic"
+msgstr ""
+
+#: proApp/filters/KCProCommonFilters.php:48
+msgid "Patient Clinic Updated"
+msgstr ""
+
+#: proApp/filters/KCProCommonFilters.php:79
+msgid "Patient clinic updated successfully"
+msgstr ""
+
+#: proApp/filters/KCProCommonFilters.php:82
+msgid "Clinic Not selected"
+msgstr ""
+
+#: proApp/filters/KCProDashboardFilters.php:46
+msgid "doctor dashboard"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:52
+msgid "Import Type not supported"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:153
+msgid "Same data already exists Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:159
+msgid "doctor id not valid Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:163
+msgid "Same service already exists to doctor Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:169
+msgid "Module type is not valid Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:173
+msgid "Input type is not valid Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:177
+msgid "Select/choice type input field options not available Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:183
+msgid "Clinic admin email is already used by other users Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:187
+msgid "Clinic  email is already used by other users Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:191
+msgid "Clinic admin email is already used by other clinic Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:195
+msgid "Clinic  email is already used by other clinic Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:201
+#: proApp/filters/KCProDataImportFilters.php:211
+#: proApp/filters/KCProDataImportFilters.php:221
+msgid "Email is already used by other users Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:205
+#: proApp/filters/KCProDataImportFilters.php:215
+#: proApp/filters/KCProDataImportFilters.php:225
+msgid "Failed to saved user data Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:231
+msgid "Same medicine already exists Rows"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:248
+msgid " Data Import Successfully"
+msgstr ""
+
+#: proApp/filters/KCProDataImportFilters.php:267
+msgid "Demo import files"
+msgstr ""
+
+#: proApp/filters/KCProDoctorReviewFilters.php:58
+msgid "Data Founded"
+msgstr ""
+
+#: proApp/filters/KCProDoctorReviewFilters.php:64
+msgid "Date Not Found"
+msgstr ""
+
+#: proApp/filters/KCProDoctorReviewFilters.php:90
+msgid "Thank you for your review"
+msgstr ""
+
+#: proApp/filters/KCProDoctorReviewFilters.php:113
+msgid "doctor review/rating details"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:50
+msgid "Google setting saved successfully"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:56
+msgid "Google setting not saved"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:91
+msgid "Google Calendar Connected"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:114
+msgid "Google Calendar Disconnected"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:180
+msgid "template post not exists"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:325
+msgid "Google template  saved successfully."
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:335
+msgid "Patient Calender Enable"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:335
+msgid "Patient Calender Disabled"
+msgstr ""
+
+#: proApp/filters/KCProGoogleCalenderFilters.php:341
+msgid "Patient Calender disable"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:66
+msgid "Language updated successfully"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:72
+msgid "Language updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:166
+msgid "Successfully print prescription"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:172
+#: proApp/filters/KCProLanaguageFilters.php:180
+msgid "No Data Found"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:186
+msgid "Failed to print"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:198
+msgid "Theme Color updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:204
+msgid "Theme Color not updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:216
+msgid "Theme logo updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:222
+msgid "Failed to update theme logo"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:235
+msgid "Theme loader updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:241
+msgid "Failed to update theme loader"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:254
+#: proApp/filters/KCProLanaguageFilters.php:262
+msgid "Theme mode updated"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:303
+#: proApp/filters/KCProLanaguageFilters.php:320
+msgid "Configuration saved"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:308
+#: proApp/filters/KCProLanaguageFilters.php:325
+msgid "Configuration not saved"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:471
+msgid "SMS template  saved successfully."
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:551
+msgid "Language File Updated successfully."
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:556
+msgid "Failed to update file"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:662
+#: proApp/filters/KCProLanaguageFilters.php:677
+#: proApp/filters/KCProLanaguageFilters.php:692
+msgid "Failed to save"
+msgstr ""
+
+#: proApp/filters/KCProLanaguageFilters.php:666
+#: proApp/filters/KCProLanaguageFilters.php:681
+#: proApp/filters/KCProLanaguageFilters.php:696
+msgid "Setting Saved"
+msgstr ""
+
+#: proApp/filters/KCProMultiClinicFilters.php:61
+msgid "Clinic has been saved successfully"
+msgstr ""
+
+#: proApp/filters/KCProMultiClinicFilters.php:90
+msgid "Clinic has  been updated successfully"
+msgstr ""
+
+#: proApp/filters/KCProMultiClinicFilters.php:123
+msgid "Clinic data"
+msgstr ""
+
+#: proApp/filters/KCProMultiClinicFilters.php:130
+msgid "No data found"
+msgstr ""
+
+#: proApp/filters/KCProMultiClinicFilters.php:226
+msgid "No clinic session list found"
+msgstr ""
+
+#: proApp/filters/KCProMultiClinicFilters.php:236
+msgid "Clinic session list"
+msgstr ""
+
+#: proApp/filters/KCProPatientReport.php:33
+msgid "Same medical file name already exists,please enter different file name"
+msgstr ""
+
+#: proApp/filters/KCProPatientReport.php:48
+msgid "Report Added Successfully"
+msgstr ""
+
+#: proApp/filters/KCProPatientReport.php:120
+msgid "Report Deleted Successfully"
+msgstr ""
+
+#: proApp/filters/KCProPatientReport.php:125
+msgid "Report not Deleted Successfully"
+msgstr ""
+
+#: proApp/filters/KCProReportFilters.php:125
+#: proApp/filters/KCProReportFilters.php:292
+#: proApp/filters/KCProReportFilters.php:493
+msgid "Clinic Revenue"
+msgstr ""
+
+#: proApp/filters/KCProReportFilters.php:652
+msgid "appointment Count"
+msgstr ""
+
+#: proApp/filters/KCProReportFilters.php:803
+msgid "clinic appointment Count"
+msgstr ""
+
+#: proApp/filters/KCProSettingFilters.php:43
+#: proApp/filters/KCProSettingFilters.php:59
+msgid "Failed to update  setting"
+msgstr ""
+
+#: proApp/filters/KCProSettingFilters.php:53
+msgid "Setting update successfully"
+msgstr ""
