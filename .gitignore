@@ -1,0 +1,11 @@
+# Ignore everything in this folder
+/*
+
+# Don't ignore self
+!.gitignore
+
+# Don't ignore the kivicare-clinic-management-system directory
+!kivicare-clinic-management-system/
+
+# Don't ignore files inside the kivicare-clinic-management-system directory
+!kivicare-clinic-management-system/**
